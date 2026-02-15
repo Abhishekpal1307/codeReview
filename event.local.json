@@ -1,0 +1,10 @@
+{
+  "action": "opened",
+  "number": 1,
+  "repository": {
+    "owner": { "login": "localuser" },
+    "name": "localrepo"
+  },
+  "before": "000000",
+  "after": "111111"
+}
